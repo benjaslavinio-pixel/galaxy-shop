@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy Shop</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    color:white;
+    min-height:100vh;
+    overflow-x:hidden;
+    background:linear-gradient(-45deg,#030014,#12002f,#3b0764,#581c87,#312e81,#030014);
+    background-size:600% 600%;
+    animation:galaxia 12s ease infinite;
+}
+
+@keyframes galaxia{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+header{
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    color:#d8b4fe;
+    font-size:4rem;
+    text-shadow:0 0 20px #9333ea;
+}
+
+.hero{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero h2{
+    color:#d8b4fe;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#9333ea;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:10px;
+    font-weight:bold;
+    border:none;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#a855f7;
+}
+
+.productos{
+    padding:50px 20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    backdrop-filter:blur(10px);
+}
+
+.card h3{
+    color:#d8b4fe;
+    margin-bottom:10px;
+}
+
+.card p{
+    margin-bottom:15px;
+}
+
+.registro{
+    max-width:500px;
+    margin:50px auto;
+}
+
+.registro input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🌌 GALAXY SHOP 🌌</h1>
+</header>
+
+<section class="hero">
+    <h2>Tu tienda de Counter-Strike</h2>
+    <p>Boosting, cuentas y coaching profesional.</p>
+</section>
+
+<section class="productos">
+
+```
+<div class="grid">
+
+    <div class="card">
+        <h3>🚀 Boost de Cuenta</h3>
+        <p>Subí de rango de forma rápida y segura.</p>
+        <a href="https://discord.gg/UcBPzYGd" target="_blank" class="btn">
+            Consultar
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>🎮 Cuentas de Counter-Strike</h3>
+        <p>Cuentas listas para jugar.</p>
+        <a href="https://discord.gg/UcBPzYGd" target="_blank" class="btn">
+            Ver Stock
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>🏆 Coaching Profesional</h3>
+        <p>Mejorá tu aim y posicionamiento.</p>
+        <a href="https://discord.gg/UcBPzYGd" target="_blank" class="btn">
+            Reservar
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>👤 Mi Discord</h3>
+        <p>benjaxd_2</p>
+        <button class="btn"
+        onclick="navigator.clipboard.writeText('benjaxd_2')">
+            Copiar Discord
+        </button>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section class="registro">
+
+```
+<div class="card">
+    <h3>📧 Crear Cuenta</h3>
+
+    <form onsubmit="registrar(event)">
+        <input
+            type="email"
+            id="email"
+            placeholder="Ingresá tu Gmail"
+            required
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Contraseña"
+            required
+        >
+
+        <button type="submit" class="btn">
+            Crear Cuenta
+        </button>
+    </form>
+
+    <p id="mensaje"></p>
+</div>
+```
+
+</section>
+
+<footer>
+    Creado por <strong>benjaxd_2</strong>
+</footer>
+
+<script>
+function registrar(e){
+    e.preventDefault();
+
+    const email =
+        document.getElementById("email").value;
+
+    document.getElementById("mensaje").innerHTML =
+        "✅ Bienvenido a Galaxy Shop, " + email;
+}
+</script>
+
+</body>
+</html>
